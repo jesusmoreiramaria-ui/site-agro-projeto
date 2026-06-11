@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agro Forte - Notícias e Conhecimento do Agro</title>
+
+  <style>
+    :root{
+      --verde-1:#e9f8ee;
+      --verde-2:#c9efd6;
+      --verde-3:#7ad39a;
+      --verde-4:#2f7a4f;
+      --branco:#ffffff;
+      --texto:#1b2b1f;
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: var(--verde-1);
+      color: var(--texto);
+    }
+
+    header{
+      background: var(--branco);
+      padding:20px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      border-bottom:3px solid var(--verde-3);
+    }
+
+    header h1{
+      color: var(--verde-4);
+    }
+
+    nav a{
+      margin-left:15px;
+      text-decoration:none;
+      color: var(--verde-4);
+      font-weight:bold;
+    }
+
+    .hero{
+      padding:80px 20px;
+      text-align:center;
+      background: linear-gradient(120deg, var(--verde-2), var(--verde-1));
+    }
+
+    .hero h2{
+      font-size:40px;
+      color: var(--verde-4);
+    }
+
+    .hero p{
+      margin-top:10px;
+      font-size:18px;
+      max-width:700px;
+      margin-inline:auto;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 20px;
+      background: var(--verde-3);
+      color:#fff;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    .section{
+      padding:60px 20px;
+      text-align:center;
+    }
+
+    .section h2{
+      color: var(--verde-4);
+      margin-bottom:25px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    .card{
+      background: var(--branco);
+      border-radius:12px;
+      overflow:hidden;
+      border:1px solid var(--verde-2);
+      box-shadow:0 5px 15px rgba(0,0,0,0.05);
+      text-align:left;
+    }
+
+    .card img{
+      width:100%;
+      height:160px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:15px;
+    }
+
+    .card-content h3{
+      color: var(--verde-4);
+      margin-bottom:8px;
+    }
+
+    .tag{
+      font-size:12px;
+      background: var(--verde-2);
+      display:inline-block;
+      padding:4px 8px;
+      border-radius:6px;
+      margin-bottom:8px;
+    }
+
+    /* QUIZ */
+    .quiz-box{
+      background: var(--branco);
+      max-width:600px;
+      margin:auto;
+      padding:20px;
+      border-radius:12px;
+      border:1px solid var(--verde-2);
+    }
+
+    .quiz-box button{
+      width:100%;
+      margin:10px 0;
+      padding:10px;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      background: var(--verde-2);
+      font-weight:bold;
+    }
+
+    .quiz-box button:hover{
+      background: var(--verde-3);
+      color:white;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background: var(--branco);
+      border-top:3px solid var(--verde-3);
+      margin-top:40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🌱 Agro Forte</h1>
+  <nav>
+    <a href="#noticias">Notícias</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#servicos">Serviços</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Notícias e conhecimento do agronegócio</h2>
+  <p>Fique por dentro das novidades, tecnologias e tendências do campo.</p>
+  <a class="btn" href="#noticias">Ver notícias</a>
+</section>
+
+<!-- NOTÍCIAS -->
+<section class="section" id="noticias">
+  <h2>📰 Notícias do Agro</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30" />
+      <div class="card-content">
+        <span class="tag">Tecnologia</span>
+        <h3>Drones aumentam produtividade no campo</h3>
+        <p>O uso de drones está revolucionando o monitoramento de lavouras.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950" />
+      <div class="card-content">
+        <span class="tag">Agricultura</span>
+        <h3>Safra 2026 promete crescimento</h3>
+        <p>Especialistas indicam aumento na produção agrícola brasileira.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500594934215-2924b7f3f1b5" />
+      <div class="card-content">
+        <span class="tag">Sustentabilidade</span>
+        <h3>Práticas sustentáveis crescem no Brasil</h3>
+        <p>Produtores adotam técnicas mais ecológicas no cultivo.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="section" id="quiz">
+  <h2>❓ Quiz do Agro</h2>
+
+  <div class="quiz-box">
+    <p><b>Qual tecnologia ajuda no monitoramento das lavouras?</b></p>
+
+    <button onclick="responder(false)">Trator antigo</button>
+    <button onclick="responder(true)">Drones agrícolas</button>
+    <button onclick="responder(false)">Ferramenta manual</button>
+
+    <p id="resultado" style="margin-top:15px;font-weight:bold;"></p>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section" id="servicos">
+  <h2>🌿 Serviços</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="card-content">
+        <h3>Consultoria Rural</h3>
+        <p>Ajuda especializada para melhorar sua produção.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-content">
+        <h3>Gestão Agrícola</h3>
+        <p>Controle completo da fazenda e produtividade.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-content">
+        <h3>Tecnologia no Campo</h3>
+        <p>Inovação para aumentar eficiência agrícola.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Agro Forte - Todos os direitos reservados
+</footer>
+
+<script>
+  function responder(correto){
+    const resultado = document.getElementById("resultado");
+
+    if(correto){
+      resultado.textContent = "✅ Correto! Drones são usados para monitoramento agrícola.";
+      resultado.style.color = "green";
+    } else {
+      resultado.textContent = "❌ Errado! Tente novamente.";
+      resultado.style.color = "red";
+    }
+  }
+</script>
+
+</body>
+</html>
